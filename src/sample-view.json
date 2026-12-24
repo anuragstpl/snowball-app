@@ -1,0 +1,363 @@
+{
+  "book": {
+    "debts": [
+      {
+        "apr": 24.9,
+        "balance": 64000,
+        "createdMs": 0,
+        "id": "store",
+        "kind": "store_card",
+        "minPayment": 3500,
+        "name": "Store card",
+        "startBalance": 125000
+      },
+      {
+        "apr": 4.5,
+        "balance": 310000,
+        "createdMs": 0,
+        "id": "student",
+        "kind": "student_loan",
+        "minPayment": 6000,
+        "name": "Student loan",
+        "startBalance": 450000
+      },
+      {
+        "apr": 21.5,
+        "balance": 353000,
+        "createdMs": 0,
+        "id": "card",
+        "kind": "credit_card",
+        "minPayment": 11000,
+        "name": "Credit card",
+        "startBalance": 520000
+      },
+      {
+        "apr": 6.9,
+        "balance": 790000,
+        "createdMs": 0,
+        "id": "car",
+        "kind": "car_loan",
+        "minPayment": 28500,
+        "name": "Car loan",
+        "startBalance": 1120000
+      }
+    ],
+    "payments": [
+      {
+        "amount": 30500,
+        "dateMs": 1798000000000,
+        "debtId": "store",
+        "id": "p0",
+        "note": ""
+      },
+      {
+        "amount": 30500,
+        "dateMs": 1797222400000,
+        "debtId": "store",
+        "id": "p1",
+        "note": ""
+      },
+      {
+        "amount": 82000,
+        "dateMs": 1796444800000,
+        "debtId": "card",
+        "id": "p2",
+        "note": ""
+      },
+      {
+        "amount": 60000,
+        "dateMs": 1795667200000,
+        "debtId": "student",
+        "id": "p3",
+        "note": ""
+      },
+      {
+        "amount": 160000,
+        "dateMs": 1794889600000,
+        "debtId": "car",
+        "id": "p4",
+        "note": ""
+      },
+      {
+        "amount": 85000,
+        "dateMs": 1794112000000,
+        "debtId": "card",
+        "id": "p5",
+        "note": ""
+      },
+      {
+        "amount": 170000,
+        "dateMs": 1793334400000,
+        "debtId": "car",
+        "id": "p6",
+        "note": ""
+      },
+      {
+        "amount": 80000,
+        "dateMs": 1792556800000,
+        "debtId": "student",
+        "id": "p7",
+        "note": ""
+      }
+    ],
+    "settings": {
+      "budget": 65000,
+      "currency": "USD",
+      "customOrder": [
+        "store",
+        "student",
+        "card",
+        "car"
+      ],
+      "strategy": "snowball"
+    }
+  },
+  "firstMonth": {
+    "month": 1,
+    "year": 2027
+  },
+  "minTotal": 49000,
+  "owed": 1517000,
+  "paid": 698000,
+  "plans": {
+    "avalanche": {
+      "budget": 65000,
+      "debtFree": {
+        "month": 2,
+        "year": 2029
+      },
+      "firstMonth": {
+        "month": 1,
+        "year": 2027
+      },
+      "months": 26,
+      "order": [
+        "store",
+        "card",
+        "car",
+        "student"
+      ],
+      "payoffs": [
+        {
+          "debtId": "store",
+          "interest": 3018,
+          "month": {
+            "month": 4,
+            "year": 2027
+          },
+          "months": 4
+        },
+        {
+          "debtId": "student",
+          "interest": 23262,
+          "month": {
+            "month": 2,
+            "year": 2029
+          },
+          "months": 26
+        },
+        {
+          "debtId": "card",
+          "interest": 63151,
+          "month": {
+            "month": 4,
+            "year": 2028
+          },
+          "months": 16
+        },
+        {
+          "debtId": "car",
+          "interest": 64266,
+          "month": {
+            "month": 11,
+            "year": 2028
+          },
+          "months": 23
+        }
+      ],
+      "shortBudget": false,
+      "strategy": "avalanche",
+      "totalInterest": 153697,
+      "totalPaid": 1670697,
+      "yearly": [
+        {
+          "balance": 1517000,
+          "year": null
+        },
+        {
+          "balance": 856206,
+          "year": 2027
+        },
+        {
+          "balance": 110113,
+          "year": 2028
+        },
+        {
+          "balance": 0,
+          "year": 2029
+        }
+      ]
+    },
+    "bump": 5000,
+    "bumped": {
+      "month": 1,
+      "year": 2029
+    },
+    "custom": {
+      "budget": 65000,
+      "debtFree": {
+        "month": 3,
+        "year": 2029
+      },
+      "firstMonth": {
+        "month": 1,
+        "year": 2027
+      },
+      "months": 27,
+      "order": [
+        "store",
+        "student",
+        "card",
+        "car"
+      ],
+      "payoffs": [
+        {
+          "debtId": "store",
+          "interest": 3018,
+          "month": {
+            "month": 4,
+            "year": 2027
+          },
+          "months": 4
+        },
+        {
+          "debtId": "student",
+          "interest": 10994,
+          "month": {
+            "month": 4,
+            "year": 2028
+          },
+          "months": 16
+        },
+        {
+          "debtId": "card",
+          "interest": 109012,
+          "month": {
+            "month": 12,
+            "year": 2028
+          },
+          "months": 24
+        },
+        {
+          "debtId": "car",
+          "interest": 70817,
+          "month": {
+            "month": 3,
+            "year": 2029
+          },
+          "months": 27
+        }
+      ],
+      "shortBudget": false,
+      "strategy": "custom",
+      "totalInterest": 193841,
+      "totalPaid": 1710841,
+      "yearly": [
+        {
+          "balance": 1517000,
+          "year": null
+        },
+        {
+          "balance": 865625,
+          "year": 2027
+        },
+        {
+          "balance": 149373,
+          "year": 2028
+        },
+        {
+          "balance": 0,
+          "year": 2029
+        }
+      ]
+    },
+    "snowball": {
+      "budget": 65000,
+      "debtFree": {
+        "month": 3,
+        "year": 2029
+      },
+      "firstMonth": {
+        "month": 1,
+        "year": 2027
+      },
+      "months": 27,
+      "order": [
+        "store",
+        "student",
+        "card",
+        "car"
+      ],
+      "payoffs": [
+        {
+          "debtId": "store",
+          "interest": 3018,
+          "month": {
+            "month": 4,
+            "year": 2027
+          },
+          "months": 4
+        },
+        {
+          "debtId": "student",
+          "interest": 10994,
+          "month": {
+            "month": 4,
+            "year": 2028
+          },
+          "months": 16
+        },
+        {
+          "debtId": "card",
+          "interest": 109012,
+          "month": {
+            "month": 12,
+            "year": 2028
+          },
+          "months": 24
+        },
+        {
+          "debtId": "car",
+          "interest": 70817,
+          "month": {
+            "month": 3,
+            "year": 2029
+          },
+          "months": 27
+        }
+      ],
+      "shortBudget": false,
+      "strategy": "snowball",
+      "totalInterest": 193841,
+      "totalPaid": 1710841,
+      "yearly": [
+        {
+          "balance": 1517000,
+          "year": null
+        },
+        {
+          "balance": 865625,
+          "year": 2027
+        },
+        {
+          "balance": 149373,
+          "year": 2028
+        },
+        {
+          "balance": 0,
+          "year": 2029
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[package]
+name = "snowball-core"
+version = "1.0.0"
+edition = "2021"
+description = "Snowball core: debts, payments and the month-by-month payoff plan (snowball, avalanche or your own order)"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
