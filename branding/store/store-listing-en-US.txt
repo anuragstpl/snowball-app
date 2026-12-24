@@ -1,0 +1,45 @@
+TITLE
+Snowball: Debt Payoff Planner
+
+SHORT DESCRIPTION
+Debt payoff planner: snowball or avalanche, your debt-free date & interest saved
+
+FULL DESCRIPTION
+Snowball is a debt payoff planner that shows you the day you'll be debt-free. Add your credit cards, loans and other debts with their balance, interest rate and minimum payment, set what you can pay each month, and Snowball works out the order to pay them in, month by month. Compare the snowball method with the avalanche method and see which gets you out of debt sooner and which saves more interest, or set your own order. Every feature is free: no subscription, no account and no bank login. One small banner keeps it that way.
+
+YOUR DEBT-FREE DATE, WORKED OUT
+• Enter each debt's balance, APR and minimum payment
+• Set your monthly budget: everything above the minimums goes to one debt at a time
+• See the month each debt is paid off, and the month you're completely debt-free
+• See the total interest you'll pay, and how much sooner a little extra each month gets you there
+
+SNOWBALL, AVALANCHE OR YOUR OWN ORDER
+• Debt snowball: smallest balance first, for quick wins that keep you going
+• Debt avalanche: highest interest rate first, to pay the least interest
+• Custom: put your debts in any order you like
+• Snowball and avalanche side by side: payoff date and interest for each
+
+TRACK EVERY PAYMENT
+• Log payments as you make them; balances and the plan update straight away
+• Each debt shows what to pay on it now and the month it will be paid off
+• Balance-by-year chart, down to zero
+• A little celebration each time a debt hits zero
+• Export your plan and payments to a CSV spreadsheet
+
+GOOD FOR
+• Credit card debt, personal loans, car loans, student loans, medical bills
+• Paying off debt as a couple or family
+• Anyone following the debt snowball method
+
+PRIVATE BY DESIGN
+• No account, no sign-up and no bank connection; we run no server
+• Your numbers stay on your phone
+
+A free debt payoff calculator, debt snowball and debt avalanche planner.
+
+CATEGORY
+Finance
+
+CONTACT
+Website: https://anuragstpl.github.io/snowball/
+Privacy policy: https://anuragstpl.github.io/snowball/privacy/
