@@ -2,8 +2,8 @@
 # Store screenshots (1080x1920): a plan with five debts, the avalanche comparison, the
 # payoff order, a debt paid off, and payments.
 PKG=com.anuragstpl.snowball
-source "$(dirname "$0")/head.sh"
-source "$(dirname "$0")/store-head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
+source "$(dirname "$0")/${STORE_HEAD:-store-head.sh}"
 store_setup
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'
 js "(async()=>{$W const add=async(n,b,a,m)=>{document.getElementById('btn-add-debt').click(); await w(500); document.getElementById('f-name').value=n; document.getElementById('f-bal').value=b; document.getElementById('f-apr').value=a; document.getElementById('f-min').value=m; document.getElementById('f-save').click(); await w(1300);}; await add('Store card','480','26.9','30'); await add('Visa card','3240','22.4','95'); await add('Medical bill','1150','0','50'); await add('Car loan','8600','6.9','265'); await add('Student loan','12400','4.8','140'); return document.getElementById('hero').innerText})()"

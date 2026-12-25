@@ -2,7 +2,7 @@
 # Smoke test on an emulator: add four debts, set the budget, compare strategies, use your
 # own order, pay one debt off, then the payments list and settings.
 PKG=com.anuragstpl.snowball
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-empty
 connect
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'
